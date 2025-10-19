@@ -1,0 +1,4 @@
+Juan Perez,85,90,78
+Ana Lopez,95,92,88
+Pedro Diaz,70,65,72
+Maria Sol,100,90,95
